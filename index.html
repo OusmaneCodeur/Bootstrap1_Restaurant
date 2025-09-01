@@ -1,0 +1,137 @@
+<!DOCTYPE html> 
+<html lang="fr"> 
+
+<head>
+    <meta charset="UTF-8"> 
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <!-- Nom dans la page --> 
+    <title>Diatou Cbon</title>
+    <!-- Bootstrap pour les styles et la mise en page -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome pour les icônes -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css">
+     <!-- Image pour l'icône de la page -->
+    <link rel="shortcut icon" href="https://media.istockphoto.com/id/584780984/photo/typographical-la-carte-quote-with-fork-and-knife.jpg?s=1024x1024&w=is&k=20&c=COtQxakm1Ef_Tj2stbx1Mhawctkbvt39m_cmhK1BTGI=" type="image/x-icon">
+    <!-- Notre style personnalisé -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+         <!-- La barre de navigation -->
+        <nav class="navbar navbar-expand-lg" style="background-color: rgb(52,52,52);">
+            <div class="container">
+                <!-- Nom du restaurant -->
+                <a class="navbar-brand text-white" href="#">Diatou Cbon</a>
+                <!-- Menu responsive -->
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <!-- Liens -->
+                <div class="collapse navbar-collapse" id="menuNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item"><a class="nav-link text-white" href="#hero">Accueil</a></li>
+                        <li class="nav-item"><a class="nav-link text-white" href="#menu">Menu</a></li>
+                        <li class="nav-item"><a class="nav-link text-white" href="#apropos">À propos</a></li>
+                        <li class="nav-item"><a class="nav-link text-white" href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- MAIN -->
+    <main>
+        <!-- Section Héros -->
+        <section id="hero" class="position-relative text-center">
+            <!-- Image héro -->
+            <img src="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/1a/29/b8/a5/table-bord-de-mer.jpg" alt="Héros" class="img-fluid w-100">
+            <!-- Texte et bouton centré sur l'image -->
+            <div class="hero-text position-absolute top-50 start-50 translate-middle text-white">
+                <h1>Bienvenue chez Diatou Cbon</h1>
+                <p>Découvrez nos plats traditionnels avec amour</p>
+                <a href="#menu" class="btn btn-warning">Voir le menu</a>
+            </div>
+        </section>
+
+        <!-- Section Menu -->
+        <section id="menu" class="container py-5 mt-5"> 
+            <h2 class="text-center mb-4">Notre Menu</h2>
+            <div class="row">
+                <!-- Plat 1 -->
+                <div class="col-md-4 mb-4">
+                    <div class="card theboudieune">
+                        <img src="https://africa-cuisine.com/wp-content/uploads/2023/03/Thieboudiene-ou-tieboudien-ou-tiep-bou-dien.jpg" alt="Thieboudieune">
+                        <div class="card-body">
+                            <h5>Thieboudieune</h5>
+                            <p>Plat sénégalais à base de riz et poisson.</p>
+                            <p>3500 CFA</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Plat 2 -->
+                <div class="col-md-4 mb-4">
+                    <div class="card yassa">
+                        <img src="https://www.simplyrecipes.com/thmb/82a9tCHi-WLM5_b1GsMCSf2QoRw=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/Simply-Recipes-Chicken-Yassa-LEAD-08-7acd905640ca4a42b823620c57379a13.jpg" alt="Yassa">
+                        <div class="card-body">
+                            <h5>Poulet Yassa</h5>
+                            <p>Poulet mariné dans une sauce à l’oignon et citron.</p>
+                            <p>3000 CFA</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Plat 3 -->
+                <div class="col-md-4 mb-4">
+                    <div class="card mafe">
+                        <img src="https://i.pinimg.com/736x/87/1d/0f/871d0f8e0262c59aa4b73afed6e8de88.jpg" alt="Mafé">
+                        <div class="card-body">
+                            <h5>C'est Bon</h5>
+                            <p>Plat plein de saveurs, à base de riz, poisson grillé et fruits de mer (crevettes, moules,huîtres).</p>
+                            <p>2800 CFA</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section À propos -->
+        <section id="apropos" class="container py-5">
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <img src="https://media.istockphoto.com/id/182175562/fr/photo/sert.jpg?s=612x612&w=0&k=20&c=Dp30yrO8NSCaljKmjtUfRbecBKuHWuS_uUqfjcVVKM8=" alt="Restaurant" class="img-fluid rounded">
+                </div>
+                <div class="col-md-6">
+                    <h2>À propos de nous</h2>
+                    <p>Chez Diatou Cbon, nous faisons la cuisine sénégalaise traditionnelle avec amour.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section Contact -->
+        <section id="contact" class="py-5">
+            <div class="container">
+                <h2 class="text-center mb-4">Contactez-nous</h2>
+                <form>
+                    <input type="text" placeholder="Nom" class="form-control mb-3">
+                    <input type="email" placeholder="Email" class="form-control mb-3">
+                    <textarea placeholder="Message" class="form-control mb-3" rows="4"></textarea>
+                    <button class="btn btn-dark">Envoyer</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="text-center py-3" style="background-color: rgb(52,52,52); color: white;">
+        <p>&copy; 2025 Diatou Cbon. Tous droits réservés.</p>
+            <!-- Les icônes -->
+        <div>
+            <a href="#"><i class="fab fa-facebook"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-tiktok"></i></a>
+        </div>
+    </footer>
+</body>
+</html>
